@@ -14,6 +14,8 @@ import {
   Users,
   Building2,
   GraduationCap,
+  School,
+  Hospital,
   Home as HomeIcon,
   Rocket,
   Store,
@@ -85,6 +87,8 @@ const Home = () => {
   ];
 
   const industries = [
+    { icon: School, name: "Education Institutions" },
+    { icon: Hospital, name: "Hospitals" },
     { icon: Building2, name: "Abroad Consultancies" },
     { icon: GraduationCap, name: "Training Institutes" },
     { icon: HomeIcon, name: "Real Estate" },
